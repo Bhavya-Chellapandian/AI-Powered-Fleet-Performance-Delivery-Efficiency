@@ -36,6 +36,7 @@ Interactive Power BI dashboard analysing fleet performance, delivery efficiency,
 - Created calculated measures for fuel efficiency, on-time delivery, and cost per KM.
 
 ## 📊 Dashboard Features
+<img width="577" height="325" alt="Screenshot 2026-07-24 222930" src="https://github.com/user-attachments/assets/44ca3d02-905c-4be9-847d-bf0403c87278" />
 
 - **Fleet Performance Overview**
 - **On-Time Delivery Analysis**
@@ -44,7 +45,6 @@ Interactive Power BI dashboard analysing fleet performance, delivery efficiency,
 - **Maintenance Cost by Vehicle Type**
 - **Key Influencers Analysis**
 - **Cost per KM Decomposition Tree**
-- **Q&A Natural Language Analysis**
 
 ## 🔑 Key Insights
 
